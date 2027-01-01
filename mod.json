@@ -1,0 +1,104 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "mac": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "tuo-nome.deathcam-gd",
+    "name": "DeathCam GD",
+    "version": "v1.0.0",
+    "developer": "TuoNome",
+    "description": "Usa la rotellina del mouse e trascina appena muori per zoomare, esplorare il livello e vedere esattamente dove e come sei morto.",
+    "tags": [
+        "gameplay",
+        "utility",
+        "cheat"
+    ],
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Attiva DeathCam",
+            "description": "Abilita la modalità ispezione con zoom e camera libera quando muori.",
+            "default": true
+        },
+        "auto-pause-on-death": {
+            "type": "bool",
+            "name": "Blocca respawn automatico",
+            "description": "Se attivo, il livello resta fermo alla morte finché non premi Respawn. Se spento, parte appena usi la rotellina o trascini.",
+            "default": true
+        },
+        "zoom-to-cursor": {
+            "type": "bool",
+            "name": "Zoom verso il cursore",
+            "description": "Ingrandisce mantenendo fisso il punto sotto il puntatore del mouse.",
+            "default": true
+        },
+        "min-zoom": {
+            "type": "float",
+            "name": "Zoom minimo",
+            "description": "Limite minimo di allontanamento della telecamera.",
+            "default": 0.3,
+            "min": 0.15,
+            "max": 1,
+            "control": {
+                "slider": true,
+                "slider-step": 0.05
+            }
+        },
+        "max-zoom": {
+            "type": "float",
+            "name": "Zoom massimo",
+            "description": "Limite massimo di ingrandimento della telecamera.",
+            "default": 6,
+            "min": 2,
+            "max": 10,
+            "control": {
+                "slider": true,
+                "slider-step": 0.5
+            }
+        },
+        "zoom-step": {
+            "type": "float",
+            "name": "Sensibilità rotellina",
+            "description": "Quanto velocemente cambia lo zoom ad ogni scatto della rotellina.",
+            "default": 0.18,
+            "min": 0.05,
+            "max": 0.5,
+            "control": {
+                "slider": true,
+                "slider-step": 0.02
+            }
+        },
+        "pan-speed": {
+            "type": "float",
+            "name": "Velocità tastiera (WASD)",
+            "description": "Velocità di movimento camera quando usi i tasti freccia o WASD.",
+            "default": 540,
+            "min": 200,
+            "max": 1200,
+            "control": {
+                "slider": true,
+                "slider-step": 20
+            }
+        },
+        "show-hitboxes": {
+            "type": "bool",
+            "name": "Hitbox alla morte",
+            "description": "Mostra le hitbox di ostacoli e giocatore mentre ispezioni la morte.",
+            "default": true
+        },
+        "show-trail": {
+            "type": "bool",
+            "name": "Scia traiettoria",
+            "description": "Disegna gli ultimi istanti di volo/salto prima dell’impatto.",
+            "default": true
+        },
+        "show-killer": {
+            "type": "bool",
+            "name": "Evidenzia ostacolo letale",
+            "description": "Evidenzia con contorno rosso l’oggetto che ti ha fatto morire.",
+            "default": true
+        }
+    }
+}
